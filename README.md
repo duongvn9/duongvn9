@@ -3,7 +3,7 @@
 ### 🧩 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=duongvn9&theme=discord_old_blurple" />
+  <img src="./profile-card.svg" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=duongvn9&theme=discord_old_blurple" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=duongvn9&theme=discord_old_blurple&utcOffset=7" />
 </div>
